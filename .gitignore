@@ -5,3 +5,8 @@
 # Python cache
 __pycache__/
 *.pyc
+
+# Secrets
+.env
+.env.*
+!.env.example

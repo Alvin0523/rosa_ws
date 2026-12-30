@@ -22,5 +22,4 @@ langchain-openai = "~=0.3.14"
 [pypi-dependencies]
 jpl-rosa = "*"
 
-[activation.env]
-SILICONFLOW_API_KEY = "sk-cnvctfxdkhicenliqakanzmolxlzxegkiiotfugkbqxaoxby"
+# Set SILICONFLOW_API_KEY in your shell before running turtle-agent. Never commit it here.
